@@ -1,0 +1,16 @@
+#include <windows.h>
+#include "resource.h"
+
+
+IDI_APP ICON "app.ico"               // ícone da aplicação (coloque um .ico na mesma pasta)
+IDR_MENU1 MENU
+{
+    POPUP "&Arquivo"
+    {
+        MENUITEM "&Sair", IDM_EXIT
+    }
+    POPUP "&Ajuda"
+    {
+        MENUITEM "&Sobre", IDM_ABOUT
+    }
+}
